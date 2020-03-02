@@ -13,3 +13,5 @@ https://github.com/GregRos/parjs/blob/master/src/examples/tuple.ts
 https://github.com/GregRos/parjs/blob/master/src/examples/math.ts
 
 https://github.com/djspiewak/parseback/blob/master/README.md#why-parseback
+
+https://github.com/Wall-ee/chinese2digits
