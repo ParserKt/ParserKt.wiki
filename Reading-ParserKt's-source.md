@@ -10,13 +10,17 @@ Recommended order for reading source:
   - RangeMap: Map-like collection with `get(N): T` and `set(ExclusiveRange<N>, T)` (Implementation and test in JVM: `TreeRangeMap`)
   - **Trie**: Map-like collection for `a/b/c` pathes
 - [parserkt:common](https://github.com/ParserKt/ParserKt/tree/master/src/commonMain/kotlin/org/parserkt)
-  - FeedModel: `SliceFeed` and `StreamFeed`
+  - **FeedModel**: `SliceFeed` and `StreamFeed`
   - [parserkt:jvm](https://github.com/ParserKt/ParserKt/tree/master/src/jvmMain/kotlin/org/parserkt)
     - ReaderFeed: `ReaderFeed(InputStream, Charset = UTF_8)`
-  - InputModel: `SourceLocation`, `Input`, `CharInput`, `inputOf`, extensions like `AllFeed.(sourceLoc/tag/error)`, etc.
+  - **InputModel**: `SourceLocation`, `Input`, `CharInput`, `inputOf`, extensions like `AllFeed.(sourceLoc/tag/error)`, etc.
   - [org.parserkt.pat](https://github.com/ParserKt/ParserKt/tree/master/src/commonMain/kotlin/org/parserkt/pat)
-    - AtomIES: item, elementIn, satisfy and StickyEnd
-    - CombSURD: Seq, Until, Repeat, Decide
+    - **AtomIES**: item, elementIn, satisfy and StickyEnd
+    - **CombSURD**: Seq, Until, Repeat, Decide
     - WrapperCCDP: Convert, Contextual, Deferred, Piped
     - PatternModel: (POPCorn) Pattern, OptionalPattern, PatternWrapper, ConstantPattern, and `toDefault`, `toConstant`, `read/show/rebuild/showByString`, etc.
     - PatternMisc: `clamWhile`, `clam`, `withState`, `stateAs`, `alsoDo`
+  - [org.parserkt.pat.complex](https://github.com/ParserKt/ParserKt/tree/master/src/commonMain/kotlin/org/parserkt/pat/complex)
+    - AuxiliarySJ: SurroundBy (prefix, suffix), JoinBy (OnItem, mergeConstantJoin, etc.)
+    - InfixPattern: `InfixPattern(item, op)`, `Precedence`, `InfixOp`, `register`, `infixl`/`infixr`, `join`
+    - TriePattern: `TriePattern()`, `PairedTriePattern()`, `typealias KeywordPattern<T> = TriePattern<Char, T>`
