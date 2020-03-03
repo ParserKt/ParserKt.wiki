@@ -20,6 +20,7 @@ Recommended order for reading source:
     - WrapperCCDP: Convert, Contextual, Deferred, Piped
     - PatternModel: (POPCorn) Pattern, OptionalPattern, PatternWrapper, ConstantPattern, and `toDefault`, `toConstant`, `read/show/rebuild/showByString`, etc.
     - PatternMisc: `clamWhile`, `clam`, `withState`, `stateAs`, `alsoDo`
+    - PatternConv: `toXXXPat`, `mergeFirst`, `discardFirst`, etc.
   - [org.parserkt.pat.complex](https://github.com/ParserKt/ParserKt/tree/master/src/commonMain/kotlin/org/parserkt/pat/complex)
     - AuxiliarySJ: SurroundBy (prefix, suffix), JoinBy (OnItem, mergeConstantJoin, etc.)
     - InfixPattern: `InfixPattern(item, op)`, `Precedence`, `InfixOp`, `register`, `infixl`/`infixr`, `join`
